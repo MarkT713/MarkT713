@@ -4,6 +4,12 @@ I am an IT professional supporting roughly 200 dental-office clients while build
 
 I am targeting **AI Integration Engineer, AI Automation Engineer, Applied AI Engineer, and AI Solutions Engineer** roles in Chicago or remote environments.
 
+## 42-second portfolio walkthrough
+
+[![Animated preview of Mark Testa's secure, cost-aware AI integration portfolio](assets/portfolio-demo.gif)](assets/mark-testa-ai-portfolio-demo.mp4)
+
+Select the preview to open the full MP4. Every screen uses synthetic data and links to inspectable repositories, tests, evaluations, releases, and passing CI.
+
 ## What I build
 
 - AI agents and copilots that automate intake, triage, retrieval, approval, and service workflows

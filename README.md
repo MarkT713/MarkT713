@@ -17,7 +17,7 @@ I am targeting **AI Integration Engineer, AI Automation Engineer, Applied AI Eng
 | Project | Business problem | Engineering evidence |
 |---|---|---|
 | [Enterprise RAG Assistant](https://github.com/MarkT713/enterprise-rag-assistant) | Employees need useful answers without crossing document permissions | Pre-retrieval ACL enforcement, grounded citations, Entra access-token validation, audit evidence, adversarial tests, Docker, CI |
-| [AI Service Desk Copilot](https://github.com/MarkT713/ai-service-desk-copilot) | Support teams need faster, safer ticket investigation and response drafting | Synthetic ticket workflow, cited runbooks, security triage, human approval, evaluations, Docker |
+| [AI Service Desk Copilot](https://github.com/MarkT713/ai-service-desk-copilot) | Support teams need faster, safer ticket investigation and response drafting | Cost-aware workflow replay, 83.34% fewer modeled content tokens, 95.80% lower illustrative modeled cost, absolute conformance/safety gates, human approval, Docker, CI |
 | [Dental AI Receptionist](https://github.com/MarkT713/dental-ai-receptionist) | Dental offices need safe after-hours intake without uncontrolled booking | Structured intake, safety escalation, mock PMS, staff approval queue, deterministic evaluations |
 | [LLM Evaluation Governance Harness](https://github.com/MarkT713/llm-eval-governance-harness) | Teams need reproducible quality and safety gates before releasing AI behavior | Provider-neutral evaluations, red-team cases, approval gates, auditable results, CI |
 | [SOC Analyst Portfolio](https://github.com/MarkT713/SOC-Analyst-Portfolio) | Security teams need analysts who can investigate and communicate clearly | Incident-response investigations, SIEM triage, MITRE ATT&CK mapping, forensics evidence |
@@ -29,12 +29,12 @@ I do not treat a larger prompt or a more expensive model as the default solution
 1. Resolve deterministic work in code before calling a model.
 2. Filter and rank evidence before generation so irrelevant context never consumes tokens.
 3. Route simple and complex tasks to different execution paths.
-4. Cache stable, permission-safe intermediate results.
+4. Cache stable, identity- and policy-scoped intermediate results without treating cache keys as authorization.
 5. Use structured outputs and compact prompts instead of conversational prompt growth.
-6. Measure input tokens, output tokens, latency, estimated cost, and quality together.
+6. Measure input tokens, output tokens, estimated cost, and conformance together—and provider latency when live calls exist.
 7. Reject an optimization if it saves tokens by reducing correctness or security.
 
-My next portfolio benchmark is focused specifically on publishing reproducible **baseline-versus-optimized token and cost measurements** with quality gates in CI.
+The service-desk project now publishes a reproducible **baseline-versus-optimized modeled replay**: 8,134 → 1,355 content tokens (**83.34% reduction**) and $0.125220 → $0.005257 illustrative modeled cost (**95.80% reduction**) with 100/100 deterministic fixture conformance and zero fixture-defined safety failures. It is explicitly not provider billing, independent live-model quality, or a production-savings claim.
 
 ## Core stack
 
